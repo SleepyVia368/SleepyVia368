@@ -16,6 +16,6 @@
 
 +:★:+━━━+:★:+━━━+:★:+━━━+:★:+━━━+:★:+━━━+:★:+━━━+:★:+━━━+:★:+━━━+:★:+━━━+:★:+━━━+:★:+*
 
-<img width="735" height="580" alt="image" src="https://github.com/user-attachments/assets/9d5ef38c-e43b-49a5-bd07-d5e3b33dae7e" />
+<img width="728" height="570" alt="image" src="https://github.com/user-attachments/assets/4294ea28-9b65-4688-8f89-d8daefe276b7" />
 
 +:★:+━━━+:★:+━━━+:★:+━━━+:★:+━━━+:★:+━━━+:★:+━━━+:★:+━━━+:★:+━━━+:★:+━━━+:★:+━━━+:★:+*
