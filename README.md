@@ -4,6 +4,8 @@
 
 ~ ★ 18yrs old / 10/25 
 
+~ ★ Heavy Regect kin !!
+
 ~ ★ https://sleepyvia368.straw.page
 
 ~ ★ https://sleepyvia368.atabook.org/
