@@ -12,7 +12,7 @@
 
 ~ ★ c+h is heavily encouraged, please come sit with me even if I may not know your fandom! I love meeting new people! Sometimes w2int, I might be off tab.
 
-~ ★ Anyone can int (SIG PEOPLE PLS INT) / Simple dni (just don't be weird)
+~ ★ Anyone can int / Simple dni (just don't be weird)
 
 ~ ★ Please do be patient with me, I'm heavily dyslexic and it might take me a moment to understand what you're saying. I'm also very socially awkward so just be aware.
 
